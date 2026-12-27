@@ -1,4 +1,4 @@
-const V="robo-my5bm81l",F=["./","./manifest.webmanifest","./icon-180.png","./icon-192.png","./icon-512.png","./assets/index-CAMRRPGd.js","./assets/index-m72Syv_1.css"];
+const V="robo-my5g8v72",F=["./","./manifest.webmanifest","./icon-180.png","./icon-192.png","./icon-512.png","./assets/index-BTYYfUOy.js","./assets/index-m72Syv_1.css"];
 addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(F)).then(()=>skipWaiting())));
 addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith('robo-')&&n!==V).map(n=>caches.delete(n)))).then(()=>clients.claim())));
 addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET'||new URL(r.url).origin!==location.origin)return;if(r.mode==='navigate')e.respondWith(fetch(r).then(q=>{const c=q.clone();caches.open(V).then(k=>k.put('./',c));return q}).catch(()=>caches.match('./')));else e.respondWith(caches.match(r).then(q=>q||fetch(r)))});
