@@ -1,0 +1,1 @@
+var e=[`🐶`,`🐱`,`🐰`,`🦁`,`🐼`,`🐸`,`🐧`,`🦊`,`🐻`,`🐨`,`🐵`,`🐯`],t=[`#ffd1d1`,`#cfe6ff`,`#ffe08a`,`#d3f2c9`,`#e6d6ff`,`#ffd9b0`,`#c9f2ee`,`#ffcdea`],n=(n,r)=>{let i=r.indexOf(n);return i<0?[`🙂`,`#ffffff`]:[e[i%e.length],t[i%t.length]]};export{n as t};
