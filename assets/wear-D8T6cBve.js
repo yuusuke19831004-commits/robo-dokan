@@ -1,0 +1,1 @@
+import{h as e}from"./kit-DveBpHFx.js";import{p as t}from"./kit-Be1gXQNs.js";function n(n,r,i,a,o,s=0){if(t(e,n,r,i,a,{pose:s}),o.clean<40){e.fillStyle=`rgba(110,80,40,.45)`;for(let[t,n,o]of[[-.12,.72,.05],[.1,.34,.07],[-.08,.2,.045],[.14,.62,.035]])e.beginPath(),e.ellipse(r+t*a,i-a*n,o*a,o*a*.7,.5,0,7),e.fill()}}export{n as t};
